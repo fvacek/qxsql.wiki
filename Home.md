@@ -5,8 +5,8 @@ Rust app server bude broker + app peer
 Pokud bude app server QE, bude se montovat jako device do brokeru
 
 qxsqld server namontuje adresarovou strukturu:
-- event
-  - id
+- api
+  - event
     - 1
       - sql
     - 2
