@@ -19,9 +19,11 @@ SQL node bude mit
     - transaction - list of exec calls in one transaction
   - signal
     - recchng RecordChanged s parametry:
-      - schema
       - table
       - id
+      - record
+        - `{}` one or more fields value changed
+        - `{"foo": "bar", ...}` record of new values
       - issuer - aby se dalo odfiltrovat to, co jsem poslal sam   
 
 * Whole tree will be readable for everyone
