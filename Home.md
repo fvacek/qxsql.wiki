@@ -14,16 +14,29 @@ qxsqld server namontuje adresarovou strukturu:
 
 SQL node bude mit 
   - metody
-    - query
-    - exec
+    - `query`
+    - `exec`
     - transaction - list of exec calls in one transaction
-  - signal
+    - `uprec` - delete, insert, update record
+      - params
+        - table
+        - id
+        - record
+          - `null` delete record
+          - `{"foo": "bar", ...}` record values to update id `id` is set or insert if `id` is `null` or not set
+        - issuer - aby se dalo odfiltrovat to, co jsem poslal sam   
+      - return
+        - numRowsAffected
+        - insert: `true` if row was inserted
+- signal
     - recchng RecordChanged s parametry:
       - table
       - id
       - record
+        - `null` record deleted
         - `{}` one or more fields value changed
         - `{"foo": "bar", ...}` record of new values
+      - insert: `true` if row was inserted
       - issuer - aby se dalo odfiltrovat to, co jsem poslal sam   
 
 * Whole tree will be readable for everyone
