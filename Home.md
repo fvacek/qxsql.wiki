@@ -26,7 +26,7 @@ SQL node bude mit
           - `{"foo": "bar", ...}` record values to update id `id` is set or insert if `id` is `null` or not set
         - issuer - aby se dalo odfiltrovat to, co jsem poslal sam   
       - return
-        - numRowsAffected
+        - numRows
         - insert: `true` if row was inserted
 - signal
     - `recchng` emitovan to `update` RecordChanged s parametry:
