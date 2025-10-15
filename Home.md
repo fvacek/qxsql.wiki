@@ -17,7 +17,7 @@ SQL node bude mit
     - `query`
     - `exec`
     - transaction - list of exec calls in one transaction
-    - `uprec` - delete, insert, update record
+    - `update` - delete, insert, update record
       - params
         - table
         - id
