@@ -29,7 +29,7 @@ SQL node bude mit
         - numRowsAffected
         - insert: `true` if row was inserted
 - signal
-    - recchng RecordChanged s parametry:
+    - `recchng` emitovan to `update` RecordChanged s parametry:
       - table
       - id
       - record
