@@ -17,17 +17,28 @@ SQL node bude mit
     - `query`
     - `exec`
     - transaction - list of exec calls in one transaction
-    - `update` - delete, insert, update record
-      - params
+    - `recinsert` - insert record
+        - table
+        - record
+          - `{"foo": "bar", ...}` record values to update 
+        - issuer - aby se dalo odfiltrovat to, co jsem poslal sam v notifikaci   
+      - return
+        - `inteeger` - inserted ID
+    - `recupdate` - update record
         - table
         - id
         - record
-          - `null` delete record
-          - `{"foo": "bar", ...}` record values to update id `id` is set or insert if `id` is `null` or not set
-        - issuer - aby se dalo odfiltrovat to, co jsem poslal sam   
+          - `{"foo": "bar", ...}` 
+        - issuer
       - return
-        - numRows
-        - insert: `true` if row was inserted
+        - `bool` - true if `id` exists
+    - `recdelete` - delete record
+      - params
+        - table
+        - id
+        - issuer 
+      - return
+        - `bool` - true if `id` exists
 - signal
     - `recchng` emitovan to `update` RecordChanged s parametry:
       - table
