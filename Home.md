@@ -45,7 +45,6 @@ SQL node bude mit
       - id
       - record
         - `null` record deleted
-        - `{}` one or more fields value changed
         - `{"foo": "bar", ...}` record of new values
       - insert: `true` if row was inserted
       - issuer - aby se dalo odfiltrovat to, co jsem poslal sam   
