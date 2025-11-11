@@ -38,9 +38,11 @@ node: `sql`
         "*" : ["read"],
       }
     },
-    "secret-token2" : {
-      "rpunches" : {rights: ["create"]},
-      "*" : {rights: ["read"]},
+    "radio" : {
+      token: "237kjkfuruiwehi"
+      tables: {
+        "rpunches" : ["create"],
+      }
     }
   }
 }
