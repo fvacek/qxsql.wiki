@@ -18,28 +18,30 @@ node: `sql`
 ### AccessConfig JSON
 ```
 {
+  tokens: {
+      "": "viewer"
+      "237382942347uruiwehi": "admin"
+      "23738294ruiwehi": "competitor"
+      "2dfujiki": "radio"
+  }
   roles: {
     "viewer" : {
-      token: null
       tables: {
         "*" : ["read"],
       }
     },
     "admin" : {
-      token: "237382942347uruiwehi"
       tables: {
         "*" : ["read", "create", "update", "delete"],
       }
     },
     "competitor" : {
-      token: "237kjkjdkfuruiwehi"
       tables: {
         "lateentries" : ["read", "create", "update", "delete"],
         "*" : ["read"],
       }
     },
     "radio" : {
-      token: "237kjkfuruiwehi"
       tables: {
         "rpunches" : ["create"],
       }
