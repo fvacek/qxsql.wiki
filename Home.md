@@ -1,6 +1,7 @@
 # qxsqld wiki!
 
 ## SQL API
+node: `sql`
 ```
 {METH_QUERY, MetaMethod::Flag::LargeResultHint, "[s:query,{s|i|b|t|n}:params]", "{{s:name}:fields,[[s|i|b|t|n]]:rows}", AccessLevel::Read},
 {METH_EXEC, MetaMethod::Flag::None, "[s:query,{s|i|b|t|n}:params]", "{i:rows_affected,i|n:insert_id}", AccessLevel::Write},
@@ -11,3 +12,21 @@
 {METH_UPDATE, MetaMethod::Flag::None, "{s:table,i:id,{s|i|b|t|n}:record}", "b", AccessLevel::Write},
 {METH_DELETE, MetaMethod::Flag::None, "{s:table,i:id}", "b", AccessLevel::Write},
 ```
+## Db config
+### `.app:dbConfig`
+### `.app:setDbConfig`
+### DbConfig JSON
+```
+{
+  tableAccess: {
+    "secret-token1" : {
+      "lateentries" : {rights: ["read", "create", "update", "delete"]}
+    }
+    "secret-token2" : {
+      "rpunches" : {rights: ["create"]}
+    }
+  }
+}
+```
+
+
