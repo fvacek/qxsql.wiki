@@ -19,11 +19,16 @@ node: `sql`
 ```
 {
   tableAccess: {
+    "api-token" : {
+      "*" : {rights: ["read", "create", "update", "delete"]},
+    },
     "secret-token1" : {
-      "lateentries" : {rights: ["read", "create", "update", "delete"]}
-    }
+      "lateentries" : {rights: ["read", "create", "update", "delete"]},
+      "*" : {rights: ["read"]},
+    },
     "secret-token2" : {
-      "rpunches" : {rights: ["create"]}
+      "rpunches" : {rights: ["create"]},
+      "*" : {rights: ["read"]},
     }
   }
 }
