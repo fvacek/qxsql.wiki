@@ -12,19 +12,31 @@ node: `sql`
 {METH_UPDATE, MetaMethod::Flag::None, "{s:table,i:id,{s|i|b|t|n}:record}", "b", AccessLevel::Write},
 {METH_DELETE, MetaMethod::Flag::None, "{s:table,i:id}", "b", AccessLevel::Write},
 ```
-## Db config
-### `.app:dbConfig`
-### `.app:setDbConfig`
-### DbConfig JSON
+## Db access config
+### `.app:dbAccess`
+### `.app:setDbAccess`
+### AccessConfig JSON
 ```
 {
-  tableAccess: {
-    "api-token" : {
-      "*" : {rights: ["read", "create", "update", "delete"]},
+  roles: {
+    "viewer" : {
+      token: null
+      tables: {
+        "*" : ["read"],
+      }
     },
-    "secret-token1" : {
-      "lateentries" : {rights: ["read", "create", "update", "delete"]},
-      "*" : {rights: ["read"]},
+    "admin" : {
+      token: "237382942347uruiwehi"
+      tables: {
+        "*" : ["read", "create", "update", "delete"],
+      }
+    },
+    "competitor" : {
+      token: "237kjkjdkfuruiwehi"
+      tables: {
+        "lateentries" : ["read", "create", "update", "delete"],
+        "*" : ["read"],
+      }
     },
     "secret-token2" : {
       "rpunches" : {rights: ["create"]},
