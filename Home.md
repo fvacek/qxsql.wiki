@@ -12,6 +12,25 @@ node: `sql`
 {METH_UPDATE, MetaMethod::Flag::None, "{s:table,i:id,{s|i|b|t|n}:record}", "b", AccessLevel::Write},
 {METH_DELETE, MetaMethod::Flag::None, "{s:table,i:id}", "b", AccessLevel::Write},
 ```
+`recchng`
+```
+#[derive(Debug, Serialize, Deserialize, PartialEq)]
+pub enum RecOp {
+    Insert,
+    Update,
+    Delete,
+}
+
+#[derive(Debug, Serialize, Deserialize, PartialEq)]
+pub struct RecChng {
+    pub table: String,
+    pub id: i64,
+    pub record: Option<Record>,
+    pub op: RecOp,
+    pub issuer: Option<String>,
+}
+```
+
 ## Db access config
 ### `.app:dbAccess`
 ### `.app:setDbAccess`
