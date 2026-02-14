@@ -12,7 +12,9 @@ node: `sql`
 {METH_UPDATE, MetaMethod::Flag::None, "{s:table,i:id,{s|i|b|t|n}:record}", "b", AccessLevel::Write},
 {METH_DELETE, MetaMethod::Flag::None, "{s:table,i:id}", "b", AccessLevel::Write},
 ```
-`recchng`
+
+### recchng
+
 ```
 #[derive(Debug, Serialize, Deserialize, PartialEq)]
 pub enum RecOp {
