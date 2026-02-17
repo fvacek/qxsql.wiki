@@ -40,10 +40,10 @@ pub struct RecChng {
 ```
 {
   tokens: {
-      "": "viewer"
-      "237382942347uruiwehi": "admin"
-      "23738294ruiwehi": "competitor"
-      "2dfujiki": "radio"
+      "": ["viewer"]
+      "237382942347uruiwehi": ["admin"]
+      "23738294ruiwehi": ["competitor", "viewer"]
+      "2dfujiki": ["radio"]
   }
   roles: {
     "viewer" : {
