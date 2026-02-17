@@ -48,23 +48,23 @@ pub struct RecChng {
   roles: {
     "viewer" : {
       tables: {
-        "*" : ["read"],
+        "*" : "R",
       }
     },
     "admin" : {
       tables: {
-        "*" : ["read", "create", "update", "delete"],
+        "*" : "CRUDX",
       }
     },
     "competitor" : {
       tables: {
-        "lateentries" : ["read", "create", "update", "delete"],
-        "*" : ["read"],
+        "lateentries" : "CR",
+        "*" : "R",
       }
     },
     "radio" : {
       tables: {
-        "rpunches" : ["create"],
+        "rpunches" : "C",
       }
     }
   }
