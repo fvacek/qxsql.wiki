@@ -33,7 +33,7 @@ pub struct RecChng {
 }
 ```
 
-## Db access config
+## Db access config DEPRECATED
 ### `.app:dbAccess`
 ### `.app:setDbAccess`
 ### AccessConfig JSON
